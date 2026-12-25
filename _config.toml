@@ -1,0 +1,7 @@
+baseURL = "http://danielssim.github.io/site/"
+languageCode = "en-us"
+title = "A DIY approach to simulation, the universe and everything else."
+theme = "xmin"
+
+  note = "/note/:year/:month/:day/:slug/"
+  post = "/post/:year/:month/:day/:slug/"
