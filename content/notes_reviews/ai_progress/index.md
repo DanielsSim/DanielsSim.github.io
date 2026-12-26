@@ -32,7 +32,7 @@ In 2024, things first stall a little bit and then pick up speed again with the r
 
 What I'd like to suggest is:
 
-**Instead of checking what AI can do right now, consider how fast it improves and extrapolate to the next years.  **
+**Instead of checking what AI can do right now, consider how fast it improves and extrapolate to the next years.**
 
 - GPT 2 is as smart as a 6-year-old
 - GPT 3 as smart as a highschooler
