@@ -5,7 +5,13 @@ tags:
   - links
 ---
 
-These are short notes to myself on the blogposts, podcasts and other online media I've consumed. This helps me remember stuff and stops me from mindlessly staring at my screen when I should actually go to bed.
+I try to summarize every post, podcast and article I read with at least one or two takeaways. Rules:
+
+- not doing it for linkposts or posts I just skim
+- not sorting by themes, sorry.
+- German posts might get German notes unless I think it's relevant for non-german readers
+
+
 
 ### Maiden Mother Matriarch with Louise Perry: The post-literate society | Maiden Mother Matriarch 210:
  https://shows.acast.com/maiden-mother-matriarch-with-louise-perry/episodes/the-post-literate-society-maiden-mother-matriarch-210
@@ -249,7 +255,6 @@ Western empires ruled Asia more through their aura of invincibility than through
 
 Argues that the unit costs and the scalability of Tesla's cybercab are amazing.
 
-
 ----
 [Where’s the “intelligence explosion”? - by Ramez Naam](https://www.noahpinion.blog/p/wheres-the-intelligence-explosion)
 
@@ -263,7 +268,6 @@ Will ai have a further fast, FOOM intelligence explosion? Naam argues that no, w
 
 Prolific painter and artist in the first half of the 20th century. Born in Russia, fled to the US, toured the world, specially Asia incl India. Beautiful drawings.
 
-
 ----
 [There Are Bonds in the Singularity - by Alexander Campbell](https://www.campbellramble.ai/p/there-are-bonds-in-the-singularity)
 
@@ -272,9 +276,260 @@ Prolific painter and artist in the first half of the 20th century. Born in Russi
 
 Being constrained sometimes gives you better outcomes when negotiating.
 
-
-
 ----
 [Victorian elites stayed in bed until the afternoon](https://www.worksinprogress.news/p/why-were-victorian-elites-so-effective)
 
-On a full day, students spent about five hours in the classroom, compared with maybe two hours on a half day. Other schools varied, but nearly all left many hours un
+On a full day, students spent about five hours in the classroom, compared with maybe two hours on a half day. Other schools varied, but nearly all left many hours unfilled. In general, classroom hours were certainly not longer, and probably rather shorter, than those in normal schools today. 
+
+
+----
+Hotel Matze: Philosoph Hanno Sauer – Warum ist alles ein Klassenkampf?
+
+[Webseite der Episode:](https://hotelmatze.podigee.io/492-hanno-sauer)
+
+Status als soziales Kapital. Kontersignale als Möglichkeit der Elite, sich von der Mittelschicht abzusetzen.
+
+
+----
+Hotel Matze: Verhandlungsexperte Matthias Schranner – Was ist die Kunst des Verhandelns?
+
+[Webseite der Episode:](https://hotelmatze.podigee.io/566-matthias-schranner)
+
+Alles ist eine Verhandlung.
+
+----
+[REVIEW: How Dead Languages Work, by Coulter H. George](https://www.thepsmiths.com/p/review-how-dead-languages-work-by)
+ 
+Languages work very differently. The book appears to give some good examples of how.
+
+
+
+----
+[REVIEW: Sea People, by Christina Thompson - by Jane Psmith](https://www.thepsmiths.com/p/review-sea-people-by-christina-thompson)
+
+When captain Cook came to Polynesia, natives were curious and open and one of them happily joined his following expedition to Australia. They had their own navigation system and their language had stayed constant enough for 2000 years that they were able to communicate with Maori when arriving.
+
+Also see [Polynesia: History - Wikipedia](https://en.wikipedia.org/wiki/Polynesia#History)
+
+----
+[Claude, don’t touch my lump - by Adam Mastroianni](https://www.experimental-history.com/p/claude-dont-touch-my-lump)
+
+Good intro to the question on whether AI might replace jobs and the mixed evidence so far. Fails to provide a conclusion but I liked the link to the Habsburg article below 
+
+----
+[Don’t Take Advice From a Habsburg — The Dial](https://www.thedial.world/articles/news/issue-20/eduard-habsburg-the-habsburg-way-review)
+
+----
+[Why are we ruled by barbarians? - by Noah Smith](https://www.noahpinion.blog/p/why-are-we-ruled-by-barbarians)
+
+The new right seems to care a lot about acting and looking tough.
+
+----
+Odd Lots: The French Political Crisis That's Turning Into a Debt Crisis
+
+[Webseite der Episode:](https://omny.fm/shows/odd-lots/the-french-political-crisis-thats-turning-into-a-debt-crisis)
+
+[Mediendatei:](https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/9eaa512a-78cf-4f3a-b125-b4e401078052/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83)
+
+
+----
+[Did Female Seclusion Help Build Islamic Empires?](https://www.ggd.world/p/did-female-seclusion-help-build-islamic)
+
+How did Islam avoid bloody feuds between different families? A common faith, set of laws and shared practices helped mediate individual grievances. Also 
+
+> Islamic empires also developed extensive restraints on encounters that might provoke men’s sexual jealousy and rivalry. By praising female seclusion as a mark of piety and raising concerns about fitna (sexual temptation/ disorder), preachers curbed men and women’s intermixing.
+
+Or more general 
+
+> Unrelated men can become valuable allies, but not if they spar in sexual rivalry. Societies that successfully scaled-up tended to develop cultural, religious and institutional restraints on men’s sexual rivalry - from punishing adultery, to enforcing monogamy, to restricting encounters that might generate sexual temptation.
+
+
+----
+[The (Boomer) Fiscal Trap - by Alexander Campbell](https://www.campbellramble.ai/p/the-boomer-fiscal-trap)
+
+Short note, predicts...
+
+> the death of the modern western economic and social model (...). What an American might call the New Deal, or a European might call the post-war order. 
+
+
+----
+[The Death of the New Deal - by Alexander Campbell](https://www.campbellramble.ai/p/the-death-of-the-new-deal)
+
+The above in longer.
+
+
+----
+[Why Global Trepanation? - by Scott Alexander](https://www.astralcodexten.com/p/why-global-trepanation)
+
+Why did 5-10% of all prehistoric sculls have holes in them? Drilling a hole helps against hematoma (which themselves are common after being clubbed on the head) and maybe seeing some good cases helped spread the practice.
+
+
+----
+[France and the limits of liberalism - by Noah Smith](https://www.noahpinion.blog/p/france-and-the-limits-of-liberalism)
+
+France is looking economically pretty dire.
+
+Also, wealth taxes don't look so great:
+
+> At least 10,000 wealthy people left the country to avoid paying the tax; most moved to neighboring Belgium, which has a large French-speaking population. When these individuals left, France lost not only their wealth tax revenue but their income taxes and other taxes as well. French economist Eric Pichet estimates that this ended up costing the French government almost twice as much revenue as the total yielded by the wealth tax…
+
+
+
+----
+[Architectural Studies #05 - by Megan Gafford](https://www.fashionablylatetakes.com/p/architectural-studies-05)
+
+- Art Nouveau is when it looks as if it's made by elves
+- Art Deco is when it looks as if it's made by dwarfs
+
+----
+[dwarkesh](https://www.dwarkesh.com/p/lessons-in-power)
+
+
+----
+[Your Book Review: The History And Adventures Of An Atom](https://www.astralcodexten.com/p/your-book-review-the-history-and)
+
+I found part one on the nature of novels most noteworthy:
+Don Quijote marks the point where novels became a thing, everything before lacking the structure. 
+
+
+----
+[henrikkarlsson](https://www.henrikkarlsson.xyz/p/four-useful-questions)
+
+Ask if you're unhappy with something:
+
+- Why does it feel bad?
+- What is it you are trying to achieve?
+- Can you list some alternatives?
+- What would make the biggest difference?
+
+
+
+----
+[Thoughts on Owning a Self-Driving Tesla - Marginal REVOLUTION](https://marginalrevolution.com/marginalrevolution/2026/11/thoughts-on-owning-a-self-driving-tesla.html?)
+
+Rave review of Tesla's FSD
+
+
+----
+[Your Book Review: The Ghost In My Brain](https://www.astralcodexten.com/p/your-book-review-the-ghost-in-my)
+
+Case story of how having a bad concussion can leave you disabled in pretty bad ways, but sometimes fringe pseudoscience provides treatments not yet found in the mainstream.
+
+
+----
+[astralcodexten](https://www.astralcodexten.com/p/your-book-review-orality-and-literacy)
+
+Weird review not really about the book (if there is any, I haven't checked). I liked the part about oral cultures a lot better than the part about writing.
+
+
+----
+Dialectic: 58: Adam Mastroianni - Let Me Be Useful
+
+[Webseite der Episode:](https://dialectic.fm/adam-mastroianni)
+
+[Mediendatei:](https://traffic.megaphone.fm/ICDEI4840391734.mp3)
+
+
+----
+[East of Eden is a Story for Our Time - by Megan Gafford](https://www.fashionablylatetakes.com/p/east-of-eden-is-a-story-for-our-time)
+
+Gotta read east of Eden
+
+
+----
+[The avalanche that hit math is coming for AI development](https://www.dwarkesh.com/p/rsi)
+
+How we might geht to superintelligence in 2027.
+
+
+----
+
+China might have a lot of economic trouble up ahead (however, I worry that this might make shifting to war more likely as a way to hide economy troubles):
+[Why I’m becoming a China bear - by Noah Smith - Noahpinion](https://www.noahpinion.blog/p/why-im-becoming-a-china-bear)
+
+
+----
+
+... but India appears to be doing great:
+[India is quietly doing great - by Noah Smith - Noahpinion](https://www.noahpinion.blog/p/india-is-quietly-doing-great)
+
+
+----
+
+When you struggle with communication, consider how what you want to achieve is not what the other person considers acceptable:
+[The most important communication tool is intent](https://sashachapin.substack.com/p/the-most-important-communication)
+
+
+----
+
+Travel notes on congo:
+[Journeying into the Heart of Darkness - by Sophie Fuji](https://sophisms.substack.com/p/journeying-into-the-heart-of-darkness)
+
+
+----
+
+Some very successful people got there by - or at least after - slacking off for some years:
+[Bumbition - by Noah Smith - Noahpinion](https://www.noahpinion.blog/p/bumbition)
+
+
+----
+
+If you're in despair over AI, you might want to read 
+[Living in the AI world - by Ozy Brennan - Thing of Things](https://thingofthings.substack.com/p/living-in-the-ai-world)
+
+
+----
+
+Pill bottles are tested on both small children if they keep them out and on the elderly if these are able to open them:
+[Pill Bottles, Product Testing, and Pseudo-Birds](https://www.otherfeminisms.com/p/pill-bottles-product-testing-and)
+
+
+----
+What do you get by trying something for one week? 
+[slimemoldtimemold](https://slimemoldtimemold.com/2026/11/23/crosspost-what-5-week-long-experiments-taught-me-about-changing-habits/)
+
+
+----
+Steve Newman will no longer rule our superintelligent AI in the next 1-2 years.
+[secondthoughts](https://secondthoughts.ai/p/is-rsi-imminent)
+
+
+----
+
+Zvi on the riemann hypothesis proof:
+[Claude and Levent Alpöge Prove the Riemann Hypothesis](https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the)
+
+This was the second most important open math problem (after P ?= NP) and almost no one expected this any time soon.
+
+
+----
+
+Would and should you accept a future where you're ruled by a benevolent godlike ai?
+[Spitting in the Face of Glaude - by Jack Despain Zhou](https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude)
+
+
+
+----
+
+[Bliss lies on the other side of crushing, crushing boredom](https://www.henrikkarlsson.xyz/p/boredom)
+
+How much boredom would you be able to handle? And what would make it tolerable?
+
+
+----
+
+Good summary of AI progress in math:
+[palladiummag](https://www.palladiummag.com/2026/12/05/mathematics-has-been-conquered/)
+
+I did not realize how much brute-force trial and error contributed (but also understand that this was not enough but couples with some human guidance and much algorithmic progress)
+
+
+----
+
+Elisabeth has trouble concentrating and suspects it might be to much interaction with AIs:
+[The new threat to Quiet – Aceso Under Glass](https://acesounderglass.com/2026/12/20/the-new-threat-to-quiet/)
+
+
+----
+[How to communicate like a dignified cat - by Sasha Chapin](https://sashachapin.substack.com/p/how-to-communicate-like-a-dignified)
+argues that you can solve conflict by neither pushing back nor appeasing, instead acting dignified and staying in a mode of care and attention? I'm very confused on how that would play out but would love to see more examples.
